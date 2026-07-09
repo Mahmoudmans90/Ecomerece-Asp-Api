@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cpZ313bb5wI=",
+  "dgSpecHash": "4Acs/hqypXc=",
   "success": true,
-  "projectFilePath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj",
+  "projectFilePath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\dell\\.nuget\\packages\\automapper\\16.2.0\\automapper.16.2.0.nupkg.sha512",
     "C:\\Users\\dell\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",

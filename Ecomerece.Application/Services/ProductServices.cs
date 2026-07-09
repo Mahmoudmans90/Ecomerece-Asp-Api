@@ -2,6 +2,8 @@
 using Ecomerece.Application.Common;
 using Ecomerece.Application.Contructs;
 using Ecomerece.Application.Dto_s.Product;
+using Ecomerece.Application.Params;
+using Ecomerece.Application.Spacifications;
 using Ecomerece.Domain.Contracts;
 using Ecomerece.Domain.Entities.Product;
 using System;
@@ -28,9 +30,10 @@ namespace Ecomerece.Application.Services
             return Result<IReadOnlyList<BrandDto>>.Ok(mappedPrands);
         }
 
-        public async Task<Result<IReadOnlyList<ProductDto>>> GetAllProductAsync(CancellationToken ct = default)
+        public async Task<Result<IReadOnlyList<ProductDto>>> GetAllProductAsync(ProductQueryParams queryParams, CancellationToken ct = default)
         {
-            var products = await unitOfWork.GetRepository<Product, int>().GetAllAsync(ct);
+            var spacifications = new ProductSpacification( queryParams);
+            var products = await unitOfWork.GetRepository<Product, int>().GetAllWithSpecificationsAsync(spacifications ,ct);
             var mappedProducts= mepper.Map<IReadOnlyList<Product>, IReadOnlyList<ProductDto>>(products);
             return Result<IReadOnlyList<ProductDto>>.Ok(mappedProducts);
         }
@@ -44,7 +47,9 @@ namespace Ecomerece.Application.Services
 
         public async Task<Result<ProductDto>> GetProductByIdAsync(int id, CancellationToken ct = default)
         {
-            var product = await unitOfWork.GetRepository<Product, int>().GetByIdAsync(id , ct);
+            var spacifications = new ProductSpacification(id);
+
+            var product = await unitOfWork.GetRepository<Product, int>().GetByIdWithSpacificationAsync(spacifications, ct);
             if (product is null)
             {
                 return Result<ProductDto>.Fail(Error.NotFound("Product.NotFound", $"No Product found with id {id}"));

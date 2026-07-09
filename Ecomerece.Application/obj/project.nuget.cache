@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nIflkR5GI3c=",
+  "dgSpecHash": "4rVHa5Sy6fo=",
   "success": true,
-  "projectFilePath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\Ecomerece.Application.csproj",
+  "projectFilePath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Ecomerece.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\dell\\.nuget\\packages\\automapper\\16.2.0\\automapper.16.2.0.nupkg.sha512",
     "C:\\Users\\dell\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",

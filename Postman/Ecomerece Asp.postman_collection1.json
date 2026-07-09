@@ -1,0 +1,158 @@
+{
+  "info": {
+    "_postman_id": "a54b66b9-8bff-495a-8b42-ca2d6924a6cd",
+    "name": "Ecomerece Asp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44884462",
+    "_collection_link": "https://go.postman.co/collection/44884462-a54b66b9-8bff-495a-8b42-ca2d6924a6cd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "Get All Products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Product By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/1",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Brands",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/Brands",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "Brands"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Types",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/Types",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "Types"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Git Products With Filters",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/?sort=4",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "typeId",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "searchValue",
+                  "value": "",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "sort",
+                  "value": "4",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BaseUrl",
+      "value": ""
+    }
+  ]
+}

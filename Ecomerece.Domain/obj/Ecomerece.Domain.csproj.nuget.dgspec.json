@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Domain\\Ecomerece.Domain.csproj": {}
+    "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Ecomerece.Domain.csproj": {}
   },
   "projects": {
-    "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Domain\\Ecomerece.Domain.csproj": {
+    "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Ecomerece.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Domain\\Ecomerece.Domain.csproj",
+        "projectUniqueName": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Ecomerece.Domain.csproj",
         "projectName": "Ecomerece.Domain",
-        "projectPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Domain\\Ecomerece.Domain.csproj",
+        "projectPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Ecomerece.Domain.csproj",
         "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Domain\\obj\\",
+        "outputPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

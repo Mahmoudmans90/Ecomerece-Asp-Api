@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\",
+  "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece.application\\profiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\profiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\spacifications\\productspacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\spacifications\\productspacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece.application\\profiles\\pictureurlresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\profiles\\pictureurlresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\params\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\params\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece.application\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\params\\productsortingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\params\\productsortingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\spacifications\\basespacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\spacifications\\basespacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.domain\\contracts\\ispacifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|solutionrelative:ecomerece.domain\\contracts\\ispacifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,66 +35,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ProductProfile.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\Profiles\\ProductProfile.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Profiles\\ProductProfile.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\Profiles\\ProductProfile.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Profiles\\ProductProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABSAAAAAAAAAA==",
+              "Title": "ProductSpacification.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\ProductSpacification.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Spacifications\\ProductSpacification.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\ProductSpacification.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Spacifications\\ProductSpacification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-09T15:36:43.167Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ApplicationServicesRegistration.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\ApplicationServicesRegistration.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\ApplicationServicesRegistration.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\ApplicationServicesRegistration.cs",
-              "RelativeToolTip": "Ecomerece.Application\\ApplicationServicesRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAB9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-09T15:35:39.48Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Api\\Program.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\Program.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Api\\Program.cs",
-              "RelativeToolTip": "Ecomerece.Api\\Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAABhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-09T15:29:07.477Z",
+              "WhenOpened": "2026-07-09T23:19:53.435Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\appsettings.json",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Api\\appsettings.json",
-              "RelativeToolTip": "Ecomerece.Api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-09T15:26:27.516Z",
+              "Title": "ISpacifications.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Contracts\\ISpacifications.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Domain\\Contracts\\ISpacifications.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Contracts\\ISpacifications.cs",
+              "RelativeToolTip": "Ecomerece.Domain\\Contracts\\ISpacifications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T23:18:39.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseSpacification.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\BaseSpacification.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Spacifications\\BaseSpacification.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\BaseSpacification.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Spacifications\\BaseSpacification.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T23:15:35.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductSortingOptions.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Params\\ProductSortingOptions.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Params\\ProductSortingOptions.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Params\\ProductSortingOptions.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Params\\ProductSortingOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T23:13:14.809Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "PictureUrlResolver.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\Profiles\\PictureUrlResolver.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Profiles\\PictureUrlResolver.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece.Application\\Profiles\\PictureUrlResolver.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Profiles\\PictureUrlResolver.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Title": "ProductQueryParams.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Params\\ProductQueryParams.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Params\\ProductQueryParams.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Params\\ProductQueryParams.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Params\\ProductQueryParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-09T15:26:22.332Z",
+              "WhenOpened": "2026-07-09T23:11:31.386Z",
               "EditorCaption": ""
             }
           ]

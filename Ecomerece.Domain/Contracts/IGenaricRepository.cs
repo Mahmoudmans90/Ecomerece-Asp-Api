@@ -12,6 +12,8 @@ namespace Ecomerece.Domain.Contracts
         void Delete(TEntity entity);
 
         Task<IReadOnlyList<TEntity>> GetAllAsync(CancellationToken ct =default);
+        Task<IReadOnlyList<TEntity>> GetAllWithSpecificationsAsync(ISpacifications<TEntity , TKey> spacifications ,CancellationToken ct =default);
         Task<TEntity> GetByIdAsync(TKey id ,CancellationToken ct=default);
+        Task<TEntity> GetByIdWithSpacificationAsync(ISpacifications<TEntity , TKey> spacifications, CancellationToken ct =default);
     }
 }

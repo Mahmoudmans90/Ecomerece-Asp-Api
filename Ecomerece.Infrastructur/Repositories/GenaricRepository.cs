@@ -34,10 +34,23 @@ namespace Ecomerece.Infrastructur.Repositories
             return res;
         }
 
+        public async Task<IReadOnlyList<TEntity>> GetAllWithSpecificationsAsync(ISpacifications<TEntity, TKey> spacifications, CancellationToken ct = default)
+        {
+            var res = SpacificationEvaluator.CreateQuery<TEntity, TKey>(dbContext.Set<TEntity>() , spacifications);
+
+            return await res.ToListAsync(ct);
+        }
+
         public async Task<TEntity> GetByIdAsync(TKey id, CancellationToken ct = default)
         {
             var res = await dbContext.Set<TEntity>().FindAsync( id, ct);
             return res;
+        }
+
+        public async Task<TEntity> GetByIdWithSpacificationAsync(ISpacifications<TEntity, TKey> spacifications, CancellationToken ct = default)
+        {
+            var res = SpacificationEvaluator.CreateQuery<TEntity, TKey>(dbContext.Set<TEntity>(), spacifications);
+            return await res.FirstOrDefaultAsync(ct);
         }
 
         public void Update(TEntity entity)

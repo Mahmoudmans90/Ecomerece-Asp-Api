@@ -1,0 +1,69 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.ilk
+*.meta
+*.iobj
+*.ipdb
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Test results
+TestResults/
+.coverage
+.coveragexml
+
+# ASP.NET / IIS
+wwwroot/lib/
+logs/
+*.log
+
+# User secrets / local settings
+
+
+
+# Database local files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep seed data json files
+!**/SeedData/
+!**/SeedData/**/*.json
+!**/Data/
+!**/Data/**/*.json
