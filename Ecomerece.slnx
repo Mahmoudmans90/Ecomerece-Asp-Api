@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Ecomerece.Api/Ecomerece.Api.csproj" />
+  <Project Path="Ecomerece.Application/Ecomerece.Application.csproj" Id="2ad32b4a-95b2-4365-a815-80b3f4d63f8e" />
+  <Project Path="Ecomerece.Domain/Ecomerece.Domain.csproj" Id="667fc628-925e-4b42-a4ed-2e0f6a3bb9c6" />
+  <Project Path="Ecomerece.Infrastructur/Ecomerece.Infrastructur.csproj" Id="a3036a1b-3759-4b77-a0c3-f03a85ae9a2b" />
+</Solution>

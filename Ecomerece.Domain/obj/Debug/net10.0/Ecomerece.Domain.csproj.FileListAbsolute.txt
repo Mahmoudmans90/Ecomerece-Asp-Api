@@ -1,0 +1,11 @@
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\bin\Debug\net10.0\Ecomerece.Domain.deps.json
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\bin\Debug\net10.0\Ecomerece.Domain.dll
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\bin\Debug\net10.0\Ecomerece.Domain.pdb
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.AssemblyInfoInputs.cache
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.AssemblyInfo.cs
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.csproj.CoreCompileInputs.cache
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.dll
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\refint\Ecomerece.Domain.dll
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.pdb
+D:\any-thing\asp_proj\Ecomerece\Ecomerece.Domain\obj\Debug\net10.0\ref\Ecomerece.Domain.dll
