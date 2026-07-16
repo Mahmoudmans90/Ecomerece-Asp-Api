@@ -1,4 +1,5 @@
-﻿using Ecomerece.Application.Contructs;
+﻿using Ecomerece.Application.Common;
+using Ecomerece.Application.Contructs;
 using Ecomerece.Application.Dto_s.Product;
 using Ecomerece.Application.Params;
 using Microsoft.AspNetCore.Http;
@@ -10,10 +11,10 @@ namespace Ecomerece.Api.Controllers
     public class ProductController(IProductService productService) : BaseApiController 
     {
         [HttpGet]
-        public async Task<ActionResult<IReadOnlyList<ProductDto>>> GetALlProducts([FromQuery] ProductQueryParams queryParams ,CancellationToken ct)
+        public async Task<ActionResult<PagonatedResult<ProductDto>>> GetALlProducts([FromQuery] ProductQueryParams queryParams ,CancellationToken ct)
         {
             var products = await productService.GetAllProductAsync(queryParams, ct);
-            return ToActionResult(products);
+            return ToActionResult<PagonatedResult<ProductDto>>(products);
         }
         [HttpGet("Brands")]
         public async Task<ActionResult<IReadOnlyList<BrandDto>>> GetALlBrands(CancellationToken ct)

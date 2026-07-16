@@ -53,6 +53,12 @@ namespace Ecomerece.Infrastructur.Repositories
             return await res.FirstOrDefaultAsync(ct);
         }
 
+        public async Task<int> GetCountWithSpecificationsAsync(ISpacifications<TEntity, TKey> spacifications, CancellationToken ct = default)
+        {
+            var res = SpacificationEvaluator.CreateQuery<TEntity, TKey>(dbContext.Set<TEntity>(), spacifications);
+            return await res.CountAsync(ct);
+        }
+
         public void Update(TEntity entity)
         {
             dbContext.Set<TEntity>().Update(entity);

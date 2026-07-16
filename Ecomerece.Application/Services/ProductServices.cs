@@ -30,12 +30,15 @@ namespace Ecomerece.Application.Services
             return Result<IReadOnlyList<BrandDto>>.Ok(mappedPrands);
         }
 
-        public async Task<Result<IReadOnlyList<ProductDto>>> GetAllProductAsync(ProductQueryParams queryParams, CancellationToken ct = default)
+        public async Task<Result<PagonatedResult<ProductDto>>> GetAllProductAsync(ProductQueryParams queryParams, CancellationToken ct = default)
         {
             var spacifications = new ProductSpacification( queryParams);
+            var Countspacifications = new ProductCountSpacification(queryParams);
+
             var products = await unitOfWork.GetRepository<Product, int>().GetAllWithSpecificationsAsync(spacifications ,ct);
+            var productsCount = await unitOfWork.GetRepository<Product, int>().GetCountWithSpecificationsAsync(Countspacifications, ct);
             var mappedProducts= mepper.Map<IReadOnlyList<Product>, IReadOnlyList<ProductDto>>(products);
-            return Result<IReadOnlyList<ProductDto>>.Ok(mappedProducts);
+            return Result<PagonatedResult<ProductDto>>.Ok(new PagonatedResult<ProductDto>(mappedProducts , queryParams.PageIndex , mappedProducts.Count , productsCount));
         }
 
         public async Task<Result<IReadOnlyList<TypeDto>>> GetAllTypeAsync(CancellationToken ct = default)

@@ -17,6 +17,19 @@ namespace Ecomerece.Application.Spacifications
 
         public Expression<Func<TEntity, object>> OrderByDesc { get; private set; }
 
+        public int Take{ get; private set; }
+
+        public int Skip { get; private set; }
+
+        public bool IsPaginated { get; private set; }
+          
+        public void ApplayPagination(int pageSize , int PageIndex)
+        {
+            IsPaginated = true;
+            Take = pageSize;
+            Skip = (PageIndex - 1 )* pageSize;
+        }
+
         protected BaseSpacification(Expression<Func<TEntity, bool>> Criteria = null)
         {
             this.Criteria = Criteria;

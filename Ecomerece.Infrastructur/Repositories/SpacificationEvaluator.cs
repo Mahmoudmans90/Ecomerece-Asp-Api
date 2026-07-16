@@ -28,6 +28,10 @@ namespace Ecomerece.Infrastructur.Repositories
             {
                 newQuery = newQuery.OrderByDescending(spacifications.OrderByDesc);
             }
+            if (spacifications.IsPaginated)
+            {
+                newQuery = newQuery.Skip(spacifications.Skip).Take(spacifications.Take);
+            }
             return newQuery;
         }
     }

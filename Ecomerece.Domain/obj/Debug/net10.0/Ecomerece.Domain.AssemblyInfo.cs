@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecomerece.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d78a7a676d42c6f10e50a1a08d29ae4267b71be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5689ece8536b4a030ef1ead0f1a753fd33412573")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecomerece.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecomerece.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

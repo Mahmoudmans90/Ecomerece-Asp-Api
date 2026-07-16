@@ -26,6 +26,7 @@ namespace Ecomerece.Application.Spacifications
                 case ProductSortingOptions.PriceDesc: AddOrderByDesc(p => p.Price); break;
                 _:AddOrderBy(p=>p.Name); break; 
             }
+            ApplayPagination(queryParams.PageSize, queryParams.PageIndex);
         }
         public ProductSpacification(int id) : base(b=>b.Id == id)
         {
