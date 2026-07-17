@@ -21,3 +21,4 @@ D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Domain\obj\Debug\net
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Domain\obj\Debug\net10.0\refint\Ecomerece.Domain.dll
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.pdb
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Domain\obj\Debug\net10.0\ref\Ecomerece.Domain.dll
+D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Domain\obj\Debug\net10.0\Ecomerece.Domain.csproj.AssemblyReference.cache

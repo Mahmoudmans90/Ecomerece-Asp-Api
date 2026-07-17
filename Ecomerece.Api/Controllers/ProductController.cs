@@ -1,4 +1,5 @@
-﻿using Ecomerece.Application.Common;
+﻿using Ecomerece.Api.Attributes;
+using Ecomerece.Application.Common;
 using Ecomerece.Application.Contructs;
 using Ecomerece.Application.Dto_s.Product;
 using Ecomerece.Application.Params;
@@ -11,6 +12,7 @@ namespace Ecomerece.Api.Controllers
     public class ProductController(IProductService productService) : BaseApiController 
     {
         [HttpGet]
+        [RedisCash(5000)]
         public async Task<ActionResult<PagonatedResult<ProductDto>>> GetALlProducts([FromQuery] ProductQueryParams queryParams ,CancellationToken ct)
         {
             var products = await productService.GetAllProductAsync(queryParams, ct);

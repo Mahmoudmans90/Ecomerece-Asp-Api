@@ -1,7 +1,10 @@
 ﻿using Ecomerece.Domain.Contracts;
+using Ecomerece.Domain.Entities.Identity;
 using Ecomerece.Infrastructur.Data;
 using Ecomerece.Infrastructur.Repositories;
 using Ecomerece.Infrastructur.Seeding;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -18,17 +21,26 @@ namespace Ecomerece.Infrastructur
         {
             services.AddDbContext<StoreDbContext>(options =>
             {
-                options.UseSqlServer(configuration  .GetConnectionString("StoreDbContext") ,
+                options.UseSqlServer(configuration.GetConnectionString("StoreDbContext"),
+
+                 sqlOptions => sqlOptions.EnableRetryOnFailure());
+            }); 
+            services.AddDbContext<StoreIdentityDbContext>(options =>
+            {
+                options.UseSqlServer(configuration.GetConnectionString("IdentityDbContext"),
 
                  sqlOptions => sqlOptions.EnableRetryOnFailure());
             });
             services.AddKeyedScoped<IDataSeeder, CatalogDataSeeder>("Catalog");
+            services.AddKeyedScoped<IDataSeeder, IDentityDataSeeder>("Identity");
             services.AddScoped<IUnitOfWork , UnitOfWork>();
             services.AddSingleton<IConnectionMultiplexer>(opt =>
             {
                 return ConnectionMultiplexer.Connect(configuration.GetConnectionString("RedisConnection"));
             });
             services.AddScoped<IBasketRepository, BasketRpository>();
+            services.AddScoped<ICachRepository, CachRepository>();
+            services.AddIdentityCore<ApplicationUser>().AddRoles<IdentityRole>().AddEntityFrameworkStores<StoreIdentityDbContext>();
             return services;
         }
     }

@@ -328,3 +328,4 @@ D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Api\obj\Debug\net10.
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Api\bin\Debug\net10.0\RESPite.dll
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Api\bin\Debug\net10.0\StackExchange.Redis.dll
 D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Api\bin\Debug\net10.0\System.IO.Hashing.dll
+D:\any-thing\asp_proj\Ecomerece\Ecomerece-Asp-Api\Ecomerece.Api\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll

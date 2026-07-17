@@ -15,6 +15,7 @@ namespace Ecomerece.Application
             services.AddAutoMapper(c => c.AddProfile(new ProductProfile()) , typeof(ApplicationServicesRegistration).Assembly);
             services.AddScoped<IProductService, ProductServices>();
             services.AddScoped<IBasketService, BasketService>();
+            services.AddScoped<ICachService, CachServices>();
             return services;
         }
     }

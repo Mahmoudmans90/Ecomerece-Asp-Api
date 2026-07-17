@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\seeding\\identitydataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\seeding\\identitydataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\infrastructureservicesregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\infrastructureservicesregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\extentions\\programextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\extentions\\programextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BasketController.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\BasketController.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\BasketController.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\BasketController.cs",
-              "RelativeToolTip": "Ecomerece.Api\\Controllers\\BasketController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAlAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ProgramExtentions.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Extentions\\ProgramExtentions.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Api\\Extentions\\ProgramExtentions.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Extentions\\ProgramExtentions.cs",
+              "RelativeToolTip": "Ecomerece.Api\\Extentions\\ProgramExtentions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-16T16:35:31.351Z",
+              "WhenOpened": "2026-07-17T16:12:44.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InfraStructureServicesRegistrations.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\InfraStructureServicesRegistrations.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\InfraStructureServicesRegistrations.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\InfraStructureServicesRegistrations.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\InfraStructureServicesRegistrations.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T16:12:04.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IDentityDataSeeder.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Seeding\\IDentityDataSeeder.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Seeding\\IDentityDataSeeder.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Seeding\\IDentityDataSeeder.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\Seeding\\IDentityDataSeeder.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T15:53:53.616Z",
               "EditorCaption": ""
             }
           ]
