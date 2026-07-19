@@ -16,6 +16,9 @@ namespace Ecomerece.Application
             services.AddScoped<IProductService, ProductServices>();
             services.AddScoped<IBasketService, BasketService>();
             services.AddScoped<ICachService, CachServices>();
+            services.AddScoped<IIdentityServices, IdentityServices>();
+            services.AddScoped<IAuthServices, AuthServices>();
+            services.AddScoped<ITokenServices, TokenServices>();
             return services;
         }
     }

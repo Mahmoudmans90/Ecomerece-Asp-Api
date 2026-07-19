@@ -2,6 +2,7 @@
 using Ecomerece.Api.Extentions;
 using Ecomerece.Application;
 using Ecomerece.Application.Profiles;
+using Ecomerece.Application.Services;
 using Ecomerece.Infrastructur;
 using Ecomerece.Infrastructur.Data;
 using Microsoft.EntityFrameworkCore;
@@ -23,6 +24,7 @@ namespace Ecomerece.Api
             builder.Services.AddApplicationServices();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.Configure<UrlSettings>(builder.Configuration.GetSection("UrlSettings"));
+            builder.Services.Configure<JwtSettings>(builder.Configuration.GetSection("JWT"));
             var app = builder.Build();
             await app.MigrateAndSeedAsync();
 

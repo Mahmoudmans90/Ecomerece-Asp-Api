@@ -3,6 +3,7 @@ using Ecomerece.Application.Common;
 using Ecomerece.Application.Contructs;
 using Ecomerece.Application.Dto_s.Product;
 using Ecomerece.Application.Params;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -11,6 +12,7 @@ namespace Ecomerece.Api.Controllers
    
     public class ProductController(IProductService productService) : BaseApiController 
     {
+        [Authorize]
         [HttpGet]
         [RedisCash(5000)]
         public async Task<ActionResult<PagonatedResult<ProductDto>>> GetALlProducts([FromQuery] ProductQueryParams queryParams ,CancellationToken ct)

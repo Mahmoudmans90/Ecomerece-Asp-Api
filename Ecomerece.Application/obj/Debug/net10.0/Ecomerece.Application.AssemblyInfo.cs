@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecomerece.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7a1dec161f25d66f7fe409080f37e73027c36b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+208378cdfb98c72d744fae7c9fe047484230f5e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecomerece.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecomerece.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
