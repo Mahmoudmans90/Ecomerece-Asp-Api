@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecomerece.Infrastructur")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+208378cdfb98c72d744fae7c9fe047484230f5e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a265a055cd43b424745f0e41a274b98f8bc7c5d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecomerece.Infrastructur")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecomerece.Infrastructur")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

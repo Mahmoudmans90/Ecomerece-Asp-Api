@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\identityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\identityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.domain\\entities\\order\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|solutionrelative:ecomerece.domain\\entities\\order\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\spacifications\\orderspacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\spacifications\\orderspacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\contructs\\iorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\contructs\\iorderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +34,84 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IdentityServices.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\IdentityServices.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\IdentityServices.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\IdentityServices.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Services\\IdentityServices.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAwwFIAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-19T21:15:16.432Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BaseApiController.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\BaseApiController.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\BaseApiController.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\BaseApiController.cs",
-              "RelativeToolTip": "Ecomerece.Api\\Controllers\\BaseApiController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-19T21:12:02.525Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AuthServices.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\AuthServices.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\AuthServices.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\AuthServices.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Services\\AuthServices.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAIAwwEoAAAAMAAAAAAAAAA==",
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Entities\\Order\\Order.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Domain\\Entities\\Order\\Order.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Entities\\Order\\Order.cs",
+              "RelativeToolTip": "Ecomerece.Domain\\Entities\\Order\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-19T21:10:45.629Z",
+              "WhenOpened": "2026-07-24T06:07:50.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderProfile.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T06:02:28.362Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\AuthController.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Ecomerece.Api\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAqwCEAAAAMAAAAAAAAAA==",
+              "Title": "OrderSpacification.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\OrderSpacification.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Spacifications\\OrderSpacification.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Spacifications\\OrderSpacification.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Spacifications\\OrderSpacification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T03:51:06.008Z",
+              "WhenOpened": "2026-07-24T05:54:30.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderServices.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\OrderServices.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Services\\OrderServices.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwF0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:45:32.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderServices.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Contructs\\IOrderServices.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Contructs\\IOrderServices.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Contructs\\IOrderServices.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Contructs\\IOrderServices.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:44:53.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Ecomerece.Api\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:43:26.103Z",
               "EditorCaption": ""
             }
           ]

@@ -1,4 +1,5 @@
 ﻿using Ecomerece.Domain.Contracts;
+using Ecomerece.Domain.Entities.Order;
 using Ecomerece.Domain.Entities.Product;
 using Ecomerece.Infrastructur.Data;
 using Microsoft.EntityFrameworkCore;
@@ -26,6 +27,7 @@ namespace Ecomerece.Infrastructur.Seeding
                 await seedIfEmptyAsync<ProductsBrand>(seedPath, "brands.json", ct);
                 await seedIfEmptyAsync<ProductsType>(seedPath, "types.json", ct);
                 await seedIfEmptyAsync<Product>(seedPath, "products.json", ct);
+                await seedIfEmptyAsync<DliveryMethod>(seedPath, "delivery.json", ct);
             }
             catch (Exception)
             {
