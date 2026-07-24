@@ -19,6 +19,7 @@ namespace Ecomerece.Application
             services.AddScoped<IIdentityServices, IdentityServices>();
             services.AddScoped<IAuthServices, AuthServices>();
             services.AddScoped<ITokenServices, TokenServices>();
+            services.AddScoped<IPaymentServices, PaymentServices>();
             services.AddScoped<IOrderServices, OrderServices>();
             return services;
         }

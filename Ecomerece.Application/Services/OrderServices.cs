@@ -68,6 +68,7 @@ namespace Ecomerece.Application.Services
                 DliveryMethodId = delveryMethod.Id,
                 Suptotal = subTotal,
                 DliveryMethod = delveryMethod,
+                PaymentIntentId = Basket.PaymentIntentId
                 
             };
             unitOfWork.GetRepository<Order, Guid>().Add(order);

@@ -15,7 +15,7 @@ namespace Ecomerece.Infrastructur.Repositories
         {
             database = connection.GetDatabase();
         }
-        public async Task<CastomerBasket?> CreateOrUpdateBasket(CastomerBasket basket, TimeSpan? timeToLive, CancellationToken ct = default)
+        public async Task<CastomerBasket?> CreateOrUpdateBasket(CastomerBasket basket, TimeSpan? timeToLive = null, CancellationToken ct = default)
         {
             var json = JsonSerializer.Serialize(basket);
             var success = await database.StringSetAsync(basket.Id , json , timeToLive ?? TimeSpan.FromDays(30));

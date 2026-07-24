@@ -1,0 +1,734 @@
+{
+  "info": {
+    "_postman_id": "a54b66b9-8bff-495a-8b42-ca2d6924a6cd",
+    "name": "Ecomerece Asp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44884462",
+    "_collection_link": "https://go.postman.co/collection/44884462-a54b66b9-8bff-495a-8b42-ca2d6924a6cd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "Get All Products",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQzNDgyOTcsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.OZHRpiYMnhJwtLwaXn5IrtminNSehQG2-MHY3HVzscI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product"
+              ],
+              "query": [
+                {
+                  "key": "PageIndex",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "5",
+                  "disabled": true
+                },
+                {
+                  "key": "typeId",
+                  "value": "1",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Product By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/1",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Brands",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/Brands",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "Brands"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Types",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/Types",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                "Types"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Git Products With Filters",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Product/?sort=4",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Product",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "typeId",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "searchValue",
+                  "value": "",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "sort",
+                  "value": "4",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Basket",
+      "item": [
+        {
+          "name": "Create OR Update Basket",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"1\" ,\r\n    \"items\":[\r\n       { \"id\" : 10,\r\n        \"name\" : \"Pro\",\r\n        \"PictureUrl\" : \"any\",\r\n        \"Price\" :150,\r\n        \"Quantity\":50}\r\n    ],\r\n    \"deliveryMethodId\":2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Basket",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Basket"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Basket",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"1\" ,\r\n    \"items\":{\r\n        \"id\" : 10,\r\n        \"name\" : \"PRoducta\",\r\n        \"PictureUrl\" : \"any\",\r\n        \"Price\" :150,\r\n        \"Quantity\":50\r\n    }\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Basket/1",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Basket",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Basket",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"1\" ,\r\n    \"items\":[\r\n       { \"id\" : 10,\r\n        \"name\" : \"Pro\",\r\n        \"PictureUrl\" : \"any\",\r\n        \"Price\" :150,\r\n        \"Quantity\":50}\r\n    ]\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Basket/1",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Basket",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Email\":\"mohamedaaa@gmail.com\",\r\n    \"Password\" : \"Mohamed@123\",\r\n    \"UserName\" : \"Mohamed@s123\",\r\n    \"PhoneNumber\" : \"01234445566\",\r\n    \"DisplayName\" :\"Mohamed\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/register",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "register"
+              ],
+              "query": [
+                {
+                  "key": "PageIndex",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "5",
+                  "disabled": true
+                },
+                {
+                  "key": "typeId",
+                  "value": "1",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Email\":\"mohamed@gmail.com\",\r\n    \"Password\" : \"Mohamed@123\"   \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/login",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "login"
+              ],
+              "query": [
+                {
+                  "key": "PageIndex",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "5",
+                  "disabled": true
+                },
+                {
+                  "key": "typeId",
+                  "value": "1",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "check email exists",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQzNTEwNTYsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.1ffD1vQzkRfiWTrG47h9bLlSkiFSAXTMJ3b48MOS5dE",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/emailExists?email=mahmou@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "emailExists"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mahmou@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get User Address",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ1MDA5NDMsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.Y1FHXbGPwzuw0PdHuzO3OxVJS6r8agGMp5QUgM5n928",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/address?email=mahmou@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "address"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mahmou@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Address",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ1MDA5NDMsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.Y1FHXbGPwzuw0PdHuzO3OxVJS6r8agGMp5QUgM5n928",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Street\":\"aaa\",\r\n    \"City\":\"aaa\",\r\n    \"Country\":\"aaa\",\r\n    \"FirstName\":\"aaa\",\r\n    \"LastName\":\"aaa\"\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/address?email=mahmou@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "address"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mahmou@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Current User",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ1MDA5NDMsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.Y1FHXbGPwzuw0PdHuzO3OxVJS6r8agGMp5QUgM5n928",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Street\":\"aaa\",\r\n    \"City\":\"aaa\",\r\n    \"Country\":\"aaa\",\r\n    \"FirstName\":\"aaa\",\r\n    \"LastName\":\"aaa\"\r\n\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/auth/CurrentUser?email=mahmou@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "auth",
+                "CurrentUser"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mahmou@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "item": [
+        {
+          "name": "Create Order",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ4NzMxODUsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.RrAiMgDr0f6lrAaPPB7T6VSSdIQtmDVYx93DoN72KuU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"BasketId\": \"1\" ,\r\n    \"DeliveryMethod\":\"2\" ,\r\n    \"ShippingAddress\" :\r\n       { \"Street\" : \"10\",\r\n        \"City\" : \"caito\",\r\n        \"Country\" : \"egypt\",\r\n        \"FirstName\" :\"Mohamed\",\r\n        \"LastName\":\"50\"}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Order?email=mohamed@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Order"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mohamed@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Delivery Methods",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ4NzMxODUsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.RrAiMgDr0f6lrAaPPB7T6VSSdIQtmDVYx93DoN72KuU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"BasketId\": \"1\" ,\r\n    \"DeliveryMethod\":\"2\" ,\r\n    \"ShippingAddress\" :\r\n       { \"Street\" : \"10\",\r\n        \"City\" : \"caito\",\r\n        \"Country\" : \"egypt\",\r\n        \"FirstName\" :\"Mohamed\",\r\n        \"LastName\":\"50\"}\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Order/DeliveryMethods",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Order",
+                "DeliveryMethods"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Orders By Email",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ4NzMxODUsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.RrAiMgDr0f6lrAaPPB7T6VSSdIQtmDVYx93DoN72KuU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"BasketId\": \"1\" ,\r\n    \"DeliveryMethod\":\"2\" ,\r\n    \"ShippingAddress\" :\r\n       { \"Street\" : \"10\",\r\n        \"City\" : \"caito\",\r\n        \"Country\" : \"egypt\",\r\n        \"FirstName\" :\"Mohamed\",\r\n        \"LastName\":\"50\"}\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Order?email=mohamed@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Order"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mohamed@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Order By Email And Id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ4NzczOTIsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.Arx72Q4qAqxXCqRVG-G2PHNsnv4ELs1EtzuQkhKJ-6A",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"BasketId\": \"1\" ,\r\n    \"DeliveryMethod\":\"2\" ,\r\n    \"ShippingAddress\" :\r\n       { \"Street\" : \"10\",\r\n        \"City\" : \"caito\",\r\n        \"Country\" : \"egypt\",\r\n        \"FirstName\" :\"Mohamed\",\r\n        \"LastName\":\"50\"}\r\n}"
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Order/02e0a974-7510-45d5-91ef-08dee9435204?email=mohamed@gmail.com",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Order",
+                "02e0a974-7510-45d5-91ef-08dee9435204"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "mohamed@gmail.com"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "item": [
+        {
+          "name": "Create Payment Intend",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM4NDAwZWNhLWZjZTktNDI0My1hMWIwLTUxMzBjNGMyYWE1OCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6Im1vaGFtZWRAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ik1vaGFtZWQiLCJleHAiOjE3ODQ4ODY3MDMsImlzcyI6Imh0dHBzOi8vbG9jYWxob3N0OjcyNjkiLCJhdWQiOiJodHRwczovL2xvY2FsaG9zdDo3MjY5In0.IeN9ndT0xZ2G6IjXlQWOkg8rxzWGTB7SFZIBOH-lAls",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/Api/Payment/1",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "Api",
+                "Payment",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BaseUrl",
+      "value": ""
+    }
+  ]
+}

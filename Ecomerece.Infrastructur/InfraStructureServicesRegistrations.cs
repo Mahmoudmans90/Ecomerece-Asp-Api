@@ -1,6 +1,8 @@
-﻿using Ecomerece.Domain.Contracts;
+﻿using Ecomerece.Application.Contructs;
+using Ecomerece.Domain.Contracts;
 using Ecomerece.Domain.Entities.Identity;
 using Ecomerece.Infrastructur.Data;
+using Ecomerece.Infrastructur.Payments;
 using Ecomerece.Infrastructur.Repositories;
 using Ecomerece.Infrastructur.Seeding;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -42,6 +44,7 @@ namespace Ecomerece.Infrastructur
             });
             services.AddScoped<IBasketRepository, BasketRpository>();
             services.AddScoped<ICachRepository, CachRepository>();
+            services.AddScoped<IPaymentGateWay, StripePaymentGateway>();
 
             services.AddIdentityCore<ApplicationUser>().AddRoles<IdentityRole>().AddEntityFrameworkStores<StoreIdentityDbContext>();
             services.AddAuthentication(opt =>

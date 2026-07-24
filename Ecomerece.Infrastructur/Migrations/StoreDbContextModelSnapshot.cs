@@ -75,6 +75,9 @@ namespace Ecomerece.Infrastructur.Migrations
                         .HasMaxLength(250)
                         .HasColumnType("nvarchar(250)");
 
+                    b.Property<string>("PaymentIntentId")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<decimal>("Suptotal")
                         .HasColumnType("decimal(10,2)");
 

@@ -682,6 +682,18 @@
           }
         }
       },
+      "Stripe.net/52.1.1": {
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.3",
+          "System.Configuration.ConfigurationManager": "9.0.4"
+        },
+        "runtime": {
+          "lib/net9.0/Stripe.net.dll": {
+            "assemblyVersion": "52.1.1.0",
+            "fileVersion": "52.1.1.0"
+          }
+        }
+      },
       "System.ClientModel/1.5.1": {
         "dependencies": {
           "System.Memory.Data": "8.0.1"
@@ -836,7 +848,8 @@
         "dependencies": {
           "Ecomerece.Application": "1.0.0",
           "Microsoft.EntityFrameworkCore.SqlServer": "10.0.9",
-          "StackExchange.Redis": "3.0.17"
+          "StackExchange.Redis": "3.0.17",
+          "Stripe.net": "52.1.1"
         },
         "runtime": {
           "Ecomerece.Infrastructur.dll": {
@@ -1104,6 +1117,13 @@
       "sha512": "sha512-ItAm9lokZ1mWsQLF3u4Yw4eb/gvkX6Rp9bLAe1KUKgKAjPkALoQwTc6jJLtBZoOv9LT7RwvSIXZZb9FF30QhOg==",
       "path": "stackexchange.redis/3.0.17",
       "hashPath": "stackexchange.redis.3.0.17.nupkg.sha512"
+    },
+    "Stripe.net/52.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YR8RgHl5WEHbcNJUTv37PQzVPqt1I8i+2sepl+/aRDChqGh2EQwavbbAuytTu1hj+u42GLzUksbBlukTeONwUA==",
+      "path": "stripe.net/52.1.1",
+      "hashPath": "stripe.net.52.1.1.nupkg.sha512"
     },
     "System.ClientModel/1.5.1": {
       "type": "package",

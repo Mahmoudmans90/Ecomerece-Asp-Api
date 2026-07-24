@@ -12,6 +12,8 @@ namespace Ecomerece.Domain.Entities.Order
         public DateTime OrderDate { get; set; } = DateTime.Now;
         public ICollection<OrderItem> Items { get; set; } = [];
         public OrderAddress ShippingAddress { get; set; } = default!;
+        public string? PaymentIntentId { get; set; }
+         
         public DliveryMethod DliveryMethod { get; set; } = default!;
         [ForeignKey("DliveryMethod")]
         public int DliveryMethodId { get; set; }
