@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,6 +31,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "StripePaymentGateway.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAhwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T09:08:56.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "PaymentServices.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\PaymentServices.cs",
               "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\PaymentServices.cs",
@@ -39,7 +56,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "OrderServices.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
               "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\OrderServices.cs",

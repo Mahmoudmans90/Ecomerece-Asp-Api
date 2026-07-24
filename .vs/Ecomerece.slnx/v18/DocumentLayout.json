@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,6 +35,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecomerece.Api\\appsettings.json",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\appsettings.json",
+              "RelativeToolTip": "Ecomerece.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T09:23:39.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "StripePaymentGateway.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
               "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
@@ -43,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "PaymentServices.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\PaymentServices.cs",
               "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\PaymentServices.cs",
@@ -51,12 +68,11 @@
               "RelativeToolTip": "Ecomerece.Application\\Services\\PaymentServices.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAAADQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T09:08:21.687Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T09:08:21.687Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "OrderServices.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
               "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\OrderServices.cs",
@@ -64,12 +80,11 @@
               "RelativeToolTip": "Ecomerece.Application\\Services\\OrderServices.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAowB8AAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T09:00:47.74Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T09:00:47.74Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "PaymentController.cs",
               "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\PaymentController.cs",
               "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\PaymentController.cs",
@@ -77,8 +92,7 @@
               "RelativeToolTip": "Ecomerece.Api\\Controllers\\PaymentController.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAADwvxUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:46:13.242Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T08:46:13.242Z"
             }
           ]
         }
