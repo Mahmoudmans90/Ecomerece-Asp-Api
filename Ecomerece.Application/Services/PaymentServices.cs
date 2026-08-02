@@ -47,9 +47,9 @@ namespace Ecomerece.Application.Services
             var deliveryRepo = unitOfWork.GetRepository<DliveryMethod, int>();
             var deliveryMethod = await deliveryRepo.GetByIdAsync(basket.DeliveryMethodId.Value, ct);
             if (deliveryMethod is null) return Result<CustomerBasketDto>.Fail(Error.NotFound("deliveryMethod.NotFound", $"deliveryMethod with id {basket.DeliveryMethodId.Value} is not found"));
-            basket.ShippingPrice = deliveryMethod.Coast;
+            basket.ShippingPrice = deliveryMethod.Cost;
             var subtotal = basket.Items.Sum(i => i.Quantity * i.Price);
-            var amount = (long)Math.Round(subtotal + deliveryMethod.Coast * 100m);
+            var amount = (long)Math.Round(subtotal + deliveryMethod.Cost * 100m);
             if (!string.IsNullOrEmpty(basket.PaymentIntentId))
             {
                 var res = await paymentGateWay.UpdatePaymentIntent(basket.PaymentIntentId, amount, ct);

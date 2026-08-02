@@ -30,17 +30,17 @@ namespace Ecomerece.Infrastructur.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<decimal>("Coast")
+                    b.Property<decimal>("Cost")
                         .HasColumnType("decimal(10,2)");
+
+                    b.Property<string>("DeliveryTime")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar");
 
                     b.Property<string>("Description")
                         .IsRequired()
                         .HasMaxLength(100)
-                        .HasColumnType("varchar");
-
-                    b.Property<string>("DlivaryTime")
-                        .IsRequired()
-                        .HasMaxLength(50)
                         .HasColumnType("varchar");
 
                     b.Property<string>("ShortName")

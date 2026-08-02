@@ -19,6 +19,6 @@ namespace Ecomerece.Domain.Entities.Order
         public int DliveryMethodId { get; set; }
         public OrderStatus OrderStatus { get; set; } = OrderStatus.Pending;
         public decimal Suptotal {  get; set; }
-        public decimal GetTotal() => DliveryMethod.Coast > 0 ? Suptotal + DliveryMethod.Coast : Suptotal;
+        public decimal GetTotal() => DliveryMethod.Cost > 0 ? Suptotal + DliveryMethod.Cost : Suptotal;
     }
 }

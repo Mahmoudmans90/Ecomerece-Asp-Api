@@ -20,7 +20,7 @@ namespace Ecomerece.Infrastructur.Migrations
                     ShortName = table.Column<string>(type: "varchar(50)", maxLength: 50, nullable: false),
                     Description = table.Column<string>(type: "varchar(100)", maxLength: 100, nullable: false),
                     DlivaryTime = table.Column<string>(type: "varchar(50)", maxLength: 50, nullable: false),
-                    Coast = table.Column<decimal>(type: "decimal(10,2)", nullable: false)
+                    Cost = table.Column<decimal>(type: "decimal(10,2)", nullable: false)
                 },
                 constraints: table =>
                 {

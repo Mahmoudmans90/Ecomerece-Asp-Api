@@ -3,24 +3,24 @@
   "WorkspaceRootPath": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\payments\\stripepaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.domain\\entities\\order\\dliverymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{667FC628-925E-4B42-A4ED-2E0F6A3BB9C6}|Ecomerece.Domain\\Ecomerece.Domain.csproj|solutionrelative:ecomerece.domain\\entities\\order\\dliverymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{309A0C5A-B8CC-353E-8F91-41886B4E8BE5}|Ecomerece.Api\\Ecomerece.Api.csproj|solutionrelative:ecomerece.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\migrations\\20260721130357_ordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\migrations\\20260721130357_ordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\migrations\\20260708224316_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\migrations\\20260708224316_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2AD32B4A-95B2-4365-A815-80B3F4D63F8E}|Ecomerece.Application\\Ecomerece.Application.csproj|solutionrelative:ecomerece.application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|d:\\any-thing\\asp_proj\\ecomerece\\ecomerece-asp-api\\ecomerece.infrastructur\\migrations\\20260802192531_fixdeliverymethodpropertynames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3036A1B-3759-4B77-A0C3-F03A85AE9A2B}|Ecomerece.Infrastructur\\Ecomerece.Infrastructur.csproj|solutionrelative:ecomerece.infrastructur\\migrations\\20260802192531_fixdeliverymethodpropertynames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,64 +35,67 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\appsettings.json",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\appsettings.json",
-              "RelativeToolTip": "Ecomerece.Api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-24T09:23:39.145Z",
+              "Title": "OrderProfile.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "RelativeToolTip": "Ecomerece.Application\\Profiles\\OrderProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T19:41:44.304Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StripePaymentGateway.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
-              "RelativeToolTip": "Ecomerece.Infrastructur\\Payments\\StripePaymentGateway.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAhwB0AAAAMAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "20260721130357_OrderModule.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260721130357_OrderModule.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Migrations\\20260721130357_OrderModule.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260721130357_OrderModule.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\Migrations\\20260721130357_OrderModule.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwBYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T09:08:56.902Z",
+              "WhenOpened": "2026-08-02T19:30:31.814Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "PaymentServices.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\PaymentServices.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\PaymentServices.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\PaymentServices.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Services\\PaymentServices.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAADQAAAARAAAAAAAAAA==",
+              "Title": "20260708224316_InitialCreate.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260708224316_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Migrations\\20260708224316_InitialCreate.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260708224316_InitialCreate.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\Migrations\\20260708224316_InitialCreate.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAgwAIAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T09:08:21.687Z"
+              "WhenOpened": "2026-08-02T19:29:32.464Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "OrderServices.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Application\\Services\\OrderServices.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Application\\Services\\OrderServices.cs",
-              "RelativeToolTip": "Ecomerece.Application\\Services\\OrderServices.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowB8AAABHAAAAAAAAAA==",
+              "Title": "20260802192531_FixDeliveryMethodPropertyNames.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260802192531_FixDeliveryMethodPropertyNames.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Infrastructur\\Migrations\\20260802192531_FixDeliveryMethodPropertyNames.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Infrastructur\\Migrations\\20260802192531_FixDeliveryMethodPropertyNames.cs",
+              "RelativeToolTip": "Ecomerece.Infrastructur\\Migrations\\20260802192531_FixDeliveryMethodPropertyNames.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T09:00:47.74Z"
+              "WhenOpened": "2026-08-02T19:25:31.949Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PaymentController.cs",
-              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\PaymentController.cs",
-              "RelativeDocumentMoniker": "Ecomerece.Api\\Controllers\\PaymentController.cs",
-              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Api\\Controllers\\PaymentController.cs",
-              "RelativeToolTip": "Ecomerece.Api\\Controllers\\PaymentController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAADwvxUAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "DliveryMethod.cs",
+              "DocumentMoniker": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Entities\\Order\\DliveryMethod.cs",
+              "RelativeDocumentMoniker": "Ecomerece.Domain\\Entities\\Order\\DliveryMethod.cs",
+              "ToolTip": "D:\\any-thing\\asp_proj\\Ecomerece\\Ecomerece-Asp-Api\\Ecomerece.Domain\\Entities\\Order\\DliveryMethod.cs",
+              "RelativeToolTip": "Ecomerece.Domain\\Entities\\Order\\DliveryMethod.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:46:13.242Z"
+              "WhenOpened": "2026-08-02T18:57:54.036Z",
+              "EditorCaption": ""
             }
           ]
         }
